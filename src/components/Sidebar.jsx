@@ -2,15 +2,15 @@ import { NavLink, useLocation } from 'react-router-dom';
 import {
   LayoutDashboard, Users, ClipboardList, Stethoscope,
   Pill, FileText, Bell, Ticket, Package, CreditCard,
-  BarChart2, Settings, Bot, ChevronDown, ChevronRight, Heart
+  BarChart2, Settings, Bot, Heart, CalendarDays
 } from 'lucide-react';
-import { useState } from 'react';
 
 const navItems = [
   { to: '/', icon: LayoutDashboard, label: 'Dashboard' },
   { to: '/members', icon: Users, label: 'Anggota' },
   { to: '/care-plans', icon: ClipboardList, label: 'Care Plan' },
   { to: '/workspace', icon: Stethoscope, label: 'Care Workspace' },
+  { to: '/schedule', icon: CalendarDays, label: 'Jadwal Aktivitas' },
   { to: '/medications', icon: Pill, label: 'Obat-obatan' },
   { to: '/contracts', icon: FileText, label: 'Kontrak Layanan' },
   { to: '/notifications', icon: Bell, label: 'Notifikasi' },

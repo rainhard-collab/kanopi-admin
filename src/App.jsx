@@ -14,6 +14,7 @@ import Subscriptions from './pages/Subscriptions';
 import Reports from './pages/Reports';
 import AISuite from './pages/AISuite';
 import SettingsPage from './pages/Settings';
+import Schedule from './pages/Schedule';
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
           <Route path="/members/:id" element={<MemberDetail />} />
           <Route path="/care-plans" element={<CarePlans />} />
           <Route path="/workspace" element={<CareWorkspace />} />
+          <Route path="/schedule" element={<Schedule />} />
           <Route path="/medications" element={<Medications />} />
           <Route path="/contracts" element={<Contracts />} />
           <Route path="/notifications" element={<Notifications />} />
