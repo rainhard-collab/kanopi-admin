@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-odoo-purple: #714B67;
+  --color-odoo-purple-light: #875A7B;
+  --color-odoo-purple-dark: #5a3d53;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f0ede8; font-size: 14px; }
+#root { width: 100%; margin: 0; text-align: left; min-height: 100vh; display: flex; }
+
+h1, h2, h3, h4 { margin: 0; }
+p { margin: 0; }
+
+.sidebar-item { transition: background 0.15s; }
+.sidebar-item:hover { background: rgba(255,255,255,0.08); }
+.sidebar-item.active { background: rgba(255,255,255,0.18); border-left: 3px solid rgba(255,255,255,0.8); }
+
+.odoo-table { width: 100%; border-collapse: collapse; }
+.odoo-table th { background: #f8f7f5; font-size: 11px; font-weight: 600; color: #888; text-transform: uppercase; letter-spacing: 0.05em; padding: 10px 12px; text-align: left; border-bottom: 1px solid #e5e5e5; }
+.odoo-table td { padding: 10px 12px; border-bottom: 1px solid #f0f0f0; color: #333; font-size: 13px; }
+.odoo-table tr:hover td { background: #faf9f8; }
+.odoo-table tr.selected td { background: #eef3fb; }
+
+.badge { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+.badge-green  { background:#d1f2e8; color:#0d6b47; }
+.badge-blue   { background:#d0e8ff; color:#0056b3; }
+.badge-yellow { background:#fff3cd; color:#856404; }
+.badge-red    { background:#fde8ea; color:#b02030; }
+.badge-gray   { background:#e9ecef; color:#495057; }
+.badge-purple { background:#ede0f5; color:#4a235a; }
+.badge-orange { background:#fff0e0; color:#8a4700; }
+
+.stat-card { transition: all 0.2s; cursor: pointer; }
+.stat-card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.1); }
+
+.odoo-btn { background: #714B67; color: white; border-radius: 4px; padding: 7px 16px; font-size: 13px; font-weight: 500; cursor: pointer; border: none; display: inline-flex; align-items: center; gap: 6px; }
+.odoo-btn:hover { background: #5a3d53; }
+.odoo-btn-sm { padding: 4px 10px; font-size: 12px; }
+.odoo-btn-outline { background: white; color: #714B67; border: 1px solid #c4a8bb; border-radius: 4px; padding: 6px 14px; font-size: 13px; font-weight: 500; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.odoo-btn-outline:hover { background: #f9f0f6; }
+.odoo-btn-danger { background: #dc3545; }
+.odoo-btn-danger:hover { background: #b02030; }
+.odoo-btn-success { background: #28a745; }
+.odoo-btn-success:hover { background: #1e7e34; }
+
+.filter-chip { background: #ede0f5; color: #4a235a; border-radius: 12px; padding: 3px 10px; font-size: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; }
+.filter-chip:hover { background: #dac8ed; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.18); border-radius: 3px; }
